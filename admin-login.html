@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | EVENT CLOUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+
+    <div class="auth-container">
+
+        <div class="auth-icon">☁️</div>
+
+        <h1>EVENT <span>CLOUD</span></h1>
+
+        <h2>Admin Portal</h2>
+
+        <p class="auth-subtitle">
+            Welcome back! Sign in to manage college events.
+        </p>
+
+        <div class="auth-badge">
+            🔒 Authorized Administrators Only
+        </div>
+
+        <form id="adminLoginForm">
+
+            <label for="adminEmail">Email Address</label>
+
+            <input
+                type="email"
+                id="adminEmail"
+                placeholder="Enter admin email"
+                required
+            >
+
+            <label for="adminPassword">Password</label>
+
+            <input
+                type="password"
+                id="adminPassword"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit" class="auth-submit">
+                Admin Login →
+            </button>
+
+        </form>
+
+        <button
+            type="button"
+            id="resetPasswordBtn"
+            class="forgot-btn"
+        >
+            Forgot Password?
+        </button>
+
+        <p id="adminMessage" class="auth-message"></p>
+
+        <div class="auth-divider"></div>
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+        <p class="auth-footer">
+            EVENT CLOUD © 2026
+        </p>
+
+    </div>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>

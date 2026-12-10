@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Registrations | EVENT CLOUD</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-container registrations-page">
+
+        <h1>EVENT CLOUD</h1>
+
+        <p class="auth-subtitle">
+            Your Events, Your Experience
+        </p>
+
+        <h2>My Registrations</h2>
+
+        <p id="welcomeMessage">
+            Loading student details...
+        </p>
+
+        <div class="registration-heading">
+            <h3>Your Registered Events</h3>
+            <p>Keep track of the events you have joined.</p>
+        </div>
+
+        <!-- Registration List -->
+        <div id="registrations-container">
+            Loading your registrations...
+        </div>
+
+        <div class="registration-actions">
+
+            <button
+                type="button"
+                onclick="window.location.href='student-dashboard.html'">
+                Back to Dashboard
+            </button>
+
+            <button type="button" id="logoutBtn">
+                Logout
+            </button>
+
+        </div>
+
+        <p class="auth-footer">
+            EVENT CLOUD | College Event Registration System
+        </p>
+
+    </div>
+
+    <script type="module" src="my-registrations.js"></script>
+
+</body>
+</html>

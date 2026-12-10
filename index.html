@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="EVENT CLOUD - Explore college events, discover opportunities and connect with your campus.">
+
+    <title>EVENT CLOUD | Campus Events</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="home-page">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            EVENT<span>CLOUD.</span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+
+            <a href="#home">Home</a>
+            <a href="#events">Explore Events</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+            <a href="admin.html" class="admin-btn">
+                Admin Login ↗
+            </a>
+
+        </div>
+
+        <button
+            type="button"
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="navLinks">
+
+            ☰
+
+        </button>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                ✦ YOUR CAMPUS, YOUR EVENTS
+            </div>
+
+            <h1>
+                Discover Events.<br>
+                <span>Connect & Create.</span>
+            </h1>
+
+            <p>
+                Explore exciting campus events, register effortlessly
+                and make every college experience unforgettable.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#events" class="primary-btn">
+                    Explore Events →
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+            <div class="hero-note">
+                ✦ One platform. Endless opportunities.
+            </div>
+
+        </div>
+
+
+        <!-- HERO VISUAL -->
+        <div class="hero-visual">
+
+            <div class="floating-card card-one">
+
+                <span>🎤</span>
+
+                <div>
+                    <strong>Tech Fest 2026</strong>
+                    <small>Innovation starts here</small>
+                </div>
+
+            </div>
+
+            <div class="hero-circle">
+
+                <div class="circle-inner">
+
+                    <span class="big-icon">☁</span>
+
+                    <h3>
+                        EVENT<br>CLOUD
+                    </h3>
+
+                    <p>Experience More</p>
+
+                </div>
+
+            </div>
+
+            <div class="floating-card card-two">
+
+                <span>🎨</span>
+
+                <div>
+                    <strong>Creative Events</strong>
+                    <small>Explore your talent</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STATISTICS SECTION -->
+    <section class="stats">
+
+        <div>
+            <h2>01</h2>
+            <p>One Smart Platform</p>
+        </div>
+
+        <div>
+            <h2>24/7</h2>
+            <p>Online Accessibility</p>
+        </div>
+
+        <div>
+            <h2>100%</h2>
+            <p>Digital Registration</p>
+        </div>
+
+        <div>
+            <h2>∞</h2>
+            <p>New Opportunities</p>
+        </div>
+
+    </section>
+
+
+    <!-- EVENTS SECTION -->
+    <section class="events-section" id="events">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="tag">
+                    WHAT'S HAPPENING?
+                </span>
+
+                <h2>
+                    Explore Upcoming <span>Events</span>
+                </h2>
+
+                <p>
+                    Find your next experience and be part of something exciting.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="filter-bar">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search events..."
+                aria-label="Search events">
+
+            <select
+                id="categoryFilter"
+                aria-label="Filter events by category">
+
+                <option value="all">All Categories</option>
+                <option value="Technical">Technical</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Workshop">Workshop</option>
+                <option value="Sports">Sports</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- EVENT CARDS -->
+        <div class="event-grid" id="eventGrid">
+
+            <article class="event-card" data-category="Technical">
+
+                <div class="event-image tech-image">
+                    <span>💻</span>
+                    <label>TECHNICAL</label>
+                </div>
+
+                <div class="event-info">
+
+                    <small>📅 15 DEC 2026</small>
+
+                    <h3>Tech Innovation Fest</h3>
+
+                    <p>
+                        Showcase your ideas and explore new technologies.
+                    </p>
+
+                    <div class="event-bottom">
+
+                        <span>📍 Main Auditorium</span>
+
+                        <button type="button"
+                            class="register-btn"
+                            data-event="Tech Innovation Fest">
+                            Register →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="event-card" data-category="Cultural">
+
+                <div class="event-image cultural-image">
+                    <span>🎭</span>
+                    <label>CULTURAL</label>
+                </div>
+
+                <div class="event-info">
+
+                    <small>📅 18 DEC 2026</small>
+
+                    <h3>Cultural Carnival</h3>
+
+                    <p>
+                        Celebrate creativity, music, dance and art.
+                    </p>
+
+                    <div class="event-bottom">
+
+                        <span>📍 Open Stage</span>
+
+                        <button type="button"
+                            class="register-btn"
+                            data-event="Cultural Carnival">
+                            Register →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="event-card" data-category="Workshop">
+
+                <div class="event-image workshop-image">
+                    <span>🚀</span>
+                    <label>WORKSHOP</label>
+                </div>
+
+                <div class="event-info">
+
+                    <small>📅 20 DEC 2026</small>
+
+                    <h3>AI & Future Workshop</h3>
+
+                    <p>
+                        Discover artificial intelligence and emerging technologies.
+                    </p>
+
+                    <div class="event-bottom">
+
+                        <span>📍 Seminar Hall</span>
+
+                        <button type="button"
+                            class="register-btn"
+                            data-event="AI & Future Workshop">
+                            Register →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="event-card" data-category="Sports">
+
+                <div class="event-image sports-image">
+                    <span>🏆</span>
+                    <label>SPORTS</label>
+                </div>
+
+                <div class="event-info">
+
+                    <small>📅 22 DEC 2026</small>
+
+                    <h3>Campus Sports Meet</h3>
+
+                    <p>
+                        Bring your energy and celebrate teamwork.
+                    </p>
+
+                    <div class="event-bottom">
+
+                        <span>📍 College Ground</span>
+
+                        <button type="button"
+                            class="register-btn"
+                            data-event="Campus Sports Meet">
+                            Register →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- NO RESULTS MESSAGE -->
+        <p class="no-results" id="noResults" hidden>
+            No matching events found.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <div class="about-icon">
+            ☁
+        </div>
+
+        <div>
+
+            <span class="tag">
+                ABOUT EVENT CLOUD
+            </span>
+
+            <h2>
+                Everything About Campus Events,
+                <span>In One Place.</span>
+            </h2>
+
+            <p>
+                EVENT CLOUD is a smart event management platform
+                that connects students and organizers. It simplifies
+                event creation, online registration and participant
+                management through cloud technology.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <a href="#home" class="logo">
+            EVENT<span>CLOUD.</span>
+        </a>
+
+        <p>
+            Making Every Event Easier to Manage.
+        </p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            © 2026 EVENT CLOUD. College Project.
+        </small>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>

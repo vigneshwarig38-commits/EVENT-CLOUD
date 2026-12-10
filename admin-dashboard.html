@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | EVENT CLOUD</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-dashboard-page">
+
+    <div class="admin-dashboard-container">
+
+        <header class="admin-dashboard-header">
+
+            <div>
+                <h1>EVENT CLOUD</h1>
+                <h2>Admin Dashboard</h2>
+            </div>
+
+            <button id="adminLogoutBtn">Logout</button>
+
+        </header>
+
+        <p id="adminWelcome">Welcome, Admin!</p>
+
+        <section class="admin-section">
+
+            <h3>Manage College Events</h3>
+
+            <input
+                type="text"
+                id="eventSearch"
+                placeholder="Search events by name..."
+            >
+
+            <div id="admin-events-container">
+                Loading events...
+            </div>
+
+            <button id="addEventBtn">+ Add New Event</button>
+
+        </section>
+
+        <section class="admin-section">
+
+            <h3>Student Registrations</h3>
+
+            <input
+                type="text"
+                id="registrationSearch"
+                placeholder="Search by student name, email or event..."
+            >
+
+            <div id="admin-registrations-container">
+                Loading registrations...
+            </div>
+
+        </section>
+
+        <footer class="admin-dashboard-footer">
+            EVENT CLOUD © 2026
+            <p>College Event Registration System</p>
+        </footer>
+
+    </div>
+
+    <script type="module" src="admin-dashboard.js"></script>
+
+</body>
+</html>

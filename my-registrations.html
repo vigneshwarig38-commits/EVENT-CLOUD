@@ -11,51 +11,123 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="student-dashboard-page">
 
-    <div class="login-container registrations-page">
+    <div class="dashboard-layout">
 
-        <h1>EVENT CLOUD</h1>
+        <!-- SIDEBAR -->
+        <aside class="dashboard-sidebar">
 
-        <p class="auth-subtitle">
-            Your Events, Your Experience
-        </p>
+            <div class="dashboard-logo">
+                <span class="logo-icon">✦</span>
+                EVENT <span>CLOUD</span>
+            </div>
 
-        <h2>My Registrations</h2>
+            <div class="sidebar-menu">
 
-        <p id="welcomeMessage">
-            Loading student details...
-        </p>
+                <a href="student-dashboard.html" class="sidebar-link">
+                    <span>⌂</span> Dashboard
+                </a>
 
-        <div class="registration-heading">
-            <h3>Your Registered Events</h3>
-            <p>Keep track of the events you have joined.</p>
-        </div>
+                <a href="my-registrations.html" class="sidebar-link active">
+                    <span>▣</span> My Registrations
+                </a>
 
-        <!-- Registration List -->
-        <div id="registrations-container">
-            Loading your registrations...
-        </div>
+                <a href="index.html#events" class="sidebar-link">
+                    <span>✧</span> Explore Events
+                </a>
 
-        <div class="registration-actions">
+            </div>
 
-            <button
-                type="button"
-                onclick="window.location.href='student-dashboard.html'">
-                Back to Dashboard
-            </button>
+            <div class="sidebar-bottom">
+                <p>Dream • Participate • Grow</p>
 
-            <button type="button" id="logoutBtn">
-                Logout
-            </button>
+                <button id="logoutBtn" class="logout-button">
+                    ↪ Logout
+                </button>
+            </div>
 
-        </div>
+        </aside>
 
-        <p class="auth-footer">
-            EVENT CLOUD | College Event Registration System
-        </p>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <!-- TOP BAR -->
+            <header class="dashboard-topbar">
+
+                <div>
+                    <p class="dashboard-label">STUDENT PORTAL</p>
+                    <h2>My Registrations</h2>
+                </div>
+
+                <a href="student-dashboard.html" class="profile-chip">
+                    ← Dashboard
+                </a>
+
+            </header>
+
+
+            <!-- WELCOME BANNER -->
+            <section class="welcome-banner">
+
+                <div class="welcome-avatar">▣</div>
+
+                <div class="welcome-content">
+
+                    <p>YOUR EVENT JOURNEY</p>
+
+                    <h1 id="welcomeMessage">
+                        Loading student details...
+                    </h1>
+
+                    <span>
+                        Every registration is a new opportunity.
+                        Keep track of your campus experiences here.
+                    </span>
+
+                </div>
+
+                <div class="welcome-decoration">✦</div>
+
+            </section>
+
+
+            <!-- REGISTRATION SECTION -->
+            <section class="dashboard-events-section registrations-content">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="dashboard-label">YOUR CAMPUS ACTIVITIES</p>
+                        <h2>Registered Events</h2>
+                    </div>
+
+                    <a href="student-dashboard.html" class="view-all-link">
+                        Find More Events →
+                    </a>
+
+                </div>
+
+                <div id="registrations-container"
+                     class="dashboard-events-grid">
+
+                    <p>Loading your registrations...</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+                Made for campus moments. <span>EVENT CLOUD ✦</span>
+            </footer>
+
+        </main>
 
     </div>
+
 
     <script type="module" src="my-registrations.js"></script>
 

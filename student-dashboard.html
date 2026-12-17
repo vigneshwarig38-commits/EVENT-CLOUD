@@ -1,46 +1,161 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Student Dashboard | EVENT CLOUD</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="student-dashboard-page">
 
-    <div class="login-container">
+    <div class="dashboard-layout">
 
-        <h1>EVENT CLOUD</h1>
-        <h2>Student Dashboard</h2>
+        <!-- SIDEBAR -->
+        <aside class="dashboard-sidebar">
 
-        <p id="welcomeMessage">
-            Loading student details...
-        </p>
+            <div class="dashboard-logo">
+                <span class="logo-icon">✦</span>
+                EVENT <span>CLOUD</span>
+            </div>
 
-        <h3>Explore College Events</h3>
+            <div class="sidebar-menu">
 
-        <!-- Events Display -->
-        <div id="eventsContainer">
-            Loading events...
-        </div>
+                <a href="student-dashboard.html" class="sidebar-link active">
+                    <span>⌂</span> Dashboard
+                </a>
 
-        <p>
-            Discover upcoming events and register to participate.
-        </p>
+                <a href="my-registrations.html" class="sidebar-link">
+                    <span>▣</span> My Registrations
+                </a>
 
-        <!-- My Registrations Link -->
-        <a href="my-registrations.html" class="register-link">
-            My Registrations
-        </a>
+                <a href="index.html#events" class="sidebar-link">
+                    <span>✧</span> Explore Events
+                </a>
 
-        <!-- Logout Button -->
-        <button id="logoutBtn">Logout</button>
+            </div>
+
+            <div class="sidebar-bottom">
+                <p>Dream • Participate • Grow</p>
+                <button id="logoutBtn" class="logout-button">
+                    ↪ Logout
+                </button>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <!-- TOP NAVIGATION -->
+            <header class="dashboard-topbar">
+
+                <div>
+                    <p class="dashboard-label">STUDENT PORTAL</p>
+                    <h2>My Dashboard</h2>
+                </div>
+
+                <a href="my-registrations.html" class="profile-chip">
+                    <span>👤</span>
+                    Student Account
+                </a>
+
+            </header>
+
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-banner">
+
+                <div class="welcome-avatar">👤</div>
+
+                <div class="welcome-content">
+
+                    <p>WELCOME BACK!</p>
+
+                    <h1 id="welcomeMessage">
+                        Loading student details...
+                    </h1>
+
+                    <span>
+                        Discover exciting events and create
+                        unforgettable campus memories.
+                    </span>
+
+                </div>
+
+                <div class="welcome-decoration">✦</div>
+
+            </section>
+
+
+            <!-- QUICK INFO -->
+            <section class="dashboard-highlights">
+
+                <div class="highlight-card purple-highlight">
+                    <span class="highlight-icon">✦</span>
+                    <div>
+                        <h3>Explore</h3>
+                        <p>Discover campus events</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card blue-highlight">
+                    <span class="highlight-icon">▣</span>
+                    <div>
+                        <h3>Participate</h3>
+                        <p>Register for your favourites</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card teal-highlight">
+                    <span class="highlight-icon">★</span>
+                    <div>
+                        <h3>Experience</h3>
+                        <p>Make memorable moments</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- EVENTS SECTION -->
+            <section class="dashboard-events-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="dashboard-label">FIND YOUR NEXT EXPERIENCE</p>
+                        <h2>Upcoming Events</h2>
+                    </div>
+
+                    <a href="index.html#events" class="view-all-link">
+                        Explore All →
+                    </a>
+
+                </div>
+
+                <div id="eventsContainer" class="dashboard-events-grid">
+                    <p>Loading events...</p>
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+                Made for campus moments. <span>EVENT CLOUD ✦</span>
+            </footer>
+
+        </main>
 
     </div>
 
-    <!-- Student Dashboard JavaScript -->
+
     <script type="module" src="student-dashboard.js"></script>
 
 </body>

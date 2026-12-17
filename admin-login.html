@@ -1,78 +1,190 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Admin Login | EVENT CLOUD</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
-<body class="auth-page">
+<body class="admin-luxury-page">
 
-    <div class="auth-container">
+    <main class="admin-luxury-wrapper">
 
-        <div class="auth-icon">☁️</div>
+        <!-- LEFT BRAND PANEL -->
 
-        <h1>EVENT <span>CLOUD</span></h1>
+        <section class="admin-brand-panel">
 
-        <h2>Admin Portal</h2>
+            <div class="admin-brand-logo">
+                <span class="admin-brand-symbol">E</span>
+                <span>EVENT CLOUD</span>
+            </div>
 
-        <p class="auth-subtitle">
-            Welcome back! Sign in to manage college events.
-        </p>
+            <div class="admin-brand-content">
 
-        <div class="auth-badge">
-            🔒 Authorized Administrators Only
-        </div>
+                <span class="admin-brand-tag">
+                    MANAGEMENT • CONTROL • EXPERIENCE
+                </span>
 
-        <form id="adminLoginForm">
+                <h1>
+                    Lead.
+                    <span>Manage.</span>
+                    Inspire.
+                </h1>
 
-            <label for="adminEmail">Email Address</label>
+                <p>
+                    Manage campus experiences from one place.
+                    Organize events, monitor registrations
+                    and keep your campus connected.
+                </p>
 
-            <input
-                type="email"
-                id="adminEmail"
-                placeholder="Enter admin email"
-                required
+                <div class="admin-feature-list">
+
+                    <div class="admin-feature">
+                        <span>✦</span>
+                        Event Management
+                    </div>
+
+                    <div class="admin-feature">
+                        <span>✦</span>
+                        Student Registrations
+                    </div>
+
+                    <div class="admin-feature">
+                        <span>✦</span>
+                        Admin Dashboard
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="admin-brand-footer">
+                <span>ADMINISTRATION PORTAL</span>
+                <span>EST. 2026</span>
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT LOGIN PANEL -->
+
+        <section class="admin-form-panel">
+
+            <div class="admin-security-label">
+                <span class="admin-security-dot"></span>
+                SECURE ADMIN ACCESS
+            </div>
+
+
+            <div class="admin-heading">
+
+                <span class="admin-welcome">
+                    WELCOME BACK, ADMIN
+                </span>
+
+                <h2>
+                    Access your<br>
+                    control center.
+                </h2>
+
+                <p>
+                    Sign in with your administrator credentials.
+                </p>
+
+            </div>
+
+
+            <!-- ADMIN LOGIN FORM -->
+
+            <form id="adminLoginForm">
+
+                <div class="admin-input-group">
+
+                    <label for="adminEmail">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="adminEmail"
+                        placeholder="Enter admin email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="admin-input-group">
+
+                    <label for="adminPassword">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit" class="admin-luxury-btn">
+                    Access Admin Portal
+                    <span>→</span>
+                </button>
+
+            </form>
+
+
+            <button
+                type="button"
+                id="resetPasswordBtn"
+                class="admin-forgot-btn"
             >
-
-            <label for="adminPassword">Password</label>
-
-            <input
-                type="password"
-                id="adminPassword"
-                placeholder="Enter your password"
-                required
-            >
-
-            <button type="submit" class="auth-submit">
-                Admin Login →
+                Forgot Password?
             </button>
 
-        </form>
 
-        <button
-            type="button"
-            id="resetPasswordBtn"
-            class="forgot-btn"
-        >
-            Forgot Password?
-        </button>
+            <p id="adminMessage" class="admin-luxury-message"></p>
 
-        <p id="adminMessage" class="auth-message"></p>
 
-        <div class="auth-divider"></div>
+            <div class="admin-login-divider"></div>
 
-        <a href="index.html" class="back-home">
-            ← Back to Home
-        </a>
 
-        <p class="auth-footer">
-            EVENT CLOUD © 2026
-        </p>
+            <div class="admin-authorized-note">
+                <span>🔒</span>
+                Authorized Administrators Only
+            </div>
 
-    </div>
+
+            <div class="admin-login-bottom">
+
+                <a href="index.html">
+                    ← Back to Home
+                </a>
+
+                <span>EVENT CLOUD © 2026</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ADMIN AUTHENTICATION -->
 
     <script type="module" src="admin.js"></script>
 

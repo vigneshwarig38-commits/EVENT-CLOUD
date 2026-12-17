@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,52 +9,248 @@
     <title>Admin Dashboard | EVENT CLOUD</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body class="admin-dashboard-page">
 
-    <div class="admin-dashboard-container">
+<div class="admin-layout">
 
-        <header class="admin-dashboard-header">
+    <!-- SIDEBAR -->
+    <aside class="admin-sidebar">
+
+        <div class="admin-brand">
+
+            <div class="admin-brand-icon">E</div>
 
             <div>
-                <h1>EVENT CLOUD</h1>
-                <h2>Admin Dashboard</h2>
+                <h2>EVENT CLOUD</h2>
+                <span>ADMIN CONSOLE</span>
             </div>
 
-            <button id="adminLogoutBtn">Logout</button>
+        </div>
+
+        <div class="admin-sidebar-label">MAIN MENU</div>
+
+        <nav class="admin-navigation">
+
+            <a href="#overview" class="admin-nav-link active">
+                <span>◈</span> Dashboard
+            </a>
+
+            <a href="#events-section" class="admin-nav-link">
+                <span>▦</span> Manage Events
+            </a>
+
+            <a href="#registrations-section" class="admin-nav-link">
+                <span>♧</span> Registrations
+            </a>
+
+        </nav>
+
+        <div class="admin-sidebar-bottom">
+
+            <div class="admin-sidebar-note">
+
+                <span>✦</span>
+
+                <h4>Manage your campus</h4>
+
+                <p>Everything happening in one place.</p>
+
+            </div>
+
+            <button id="adminLogoutBtn" class="admin-logout-btn">
+                <span>↪</span> Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="admin-main">
+
+        <!-- TOP HEADER -->
+        <header class="admin-topbar">
+
+            <div>
+
+                <span class="admin-eyebrow">
+                    EVENT CLOUD / ADMIN
+                </span>
+
+                <h1>Dashboard Overview</h1>
+
+                <p>Your campus event management workspace.</p>
+
+            </div>
+
+            <div class="admin-profile">
+
+                <div class="admin-profile-avatar">A</div>
+
+                <div>
+                    <strong>Administrator</strong>
+                    <span>Control Center</span>
+                </div>
+
+            </div>
 
         </header>
 
-        <p id="adminWelcome">Welcome, Admin!</p>
 
-        <section class="admin-section">
+        <!-- WELCOME PANEL -->
+        <section class="admin-welcome-panel" id="overview">
 
-            <h3>Manage College Events</h3>
+            <div>
 
-            <input
-                type="text"
-                id="eventSearch"
-                placeholder="Search events by name..."
-            >
+                <span class="admin-welcome-tag">
+                    ✦ ADMINISTRATOR PANEL
+                </span>
+
+                <h2>Welcome Back!</h2>
+
+                <p id="adminWelcome">Welcome, Admin!</p>
+
+                <small>
+                    Manage events, monitor registrations and explore your dashboard.
+                </small>
+
+            </div>
+
+            <div class="admin-welcome-art">✦</div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="admin-overview-section">
+
+            <div class="admin-section-heading">
+
+                <div>
+
+                    <span class="admin-eyebrow">
+                        YOUR PLATFORM
+                    </span>
+
+                    <h2>Platform Statistics</h2>
+
+                </div>
+
+                <span class="admin-live-status">
+                    <span></span> Live Data
+                </span>
+
+            </div>
+
+            <!-- JAVASCRIPT LOADS STATISTICS HERE -->
+            <div id="dashboard-stats" class="dashboard-stats">
+
+                Loading statistics...
+
+            </div>
+
+        </section>
+
+
+        <!-- EVENT MANAGEMENT -->
+        <section class="admin-section admin-content-section" id="events-section">
+
+            <div class="admin-section-heading">
+
+                <div>
+
+                    <span class="admin-eyebrow">
+                        EVENT MANAGEMENT
+                    </span>
+
+                    <h2>Manage College Events</h2>
+
+                    <p>
+                        Create, update and manage your campus events.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-toolbar">
+
+                <div class="admin-search-box">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="eventSearch"
+                        placeholder="Search events by name..."
+                    >
+
+                </div>
+
+
+                <button id="addEventBtn" class="admin-add-btn">
+
+                    <span>＋</span> Add New Event
+
+                </button>
+
+            </div>
+
 
             <div id="admin-events-container">
                 Loading events...
             </div>
 
-            <button id="addEventBtn">+ Add New Event</button>
-
         </section>
 
-        <section class="admin-section">
 
-            <h3>Student Registrations</h3>
+        <!-- STUDENT REGISTRATIONS -->
+        <section class="admin-section admin-content-section" id="registrations-section">
 
-            <input
-                type="text"
-                id="registrationSearch"
-                placeholder="Search by student name, email or event..."
-            >
+            <div class="admin-section-heading">
+
+                <div>
+
+                    <span class="admin-eyebrow">
+                        STUDENT ACTIVITY
+                    </span>
+
+                    <h2>Student Registrations</h2>
+
+                    <p>
+                        View and search student event registrations.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-toolbar">
+
+                <div class="admin-search-box admin-registration-search">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="registrationSearch"
+                        placeholder="Search by student name, email or event..."
+                    >
+
+                </div>
+
+            </div>
+
 
             <div id="admin-registrations-container">
                 Loading registrations...
@@ -61,14 +258,28 @@
 
         </section>
 
-        <footer class="admin-dashboard-footer">
-            EVENT CLOUD © 2026
-            <p>College Event Registration System</p>
+
+        <!-- FOOTER -->
+        <footer class="admin-footer">
+
+            <strong>EVENT CLOUD</strong>
+
+            <span>
+                © 2026 · College Event Registration System
+            </span>
+
+            <span>
+                Designed for smarter campus experiences ✦
+            </span>
+
         </footer>
 
-    </div>
+    </main>
 
-    <script type="module" src="admin-dashboard.js"></script>
+</div>
+
+
+<script type="module" src="admin-dashboard.js"></script>
 
 </body>
 </html>
